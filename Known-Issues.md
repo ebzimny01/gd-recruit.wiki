@@ -7,3 +7,4 @@
       1. Open a Powershell prompt and go to the directory where you saved the gdrecruit_beta_debug.exe
       2. Run the following command: `.\gdrecruit_beta_debug.exe *>&1 | tee -Append debug.txt`
       3. Email the created debug.txt file to gdrecruit@mailthink.net
+   * It is possible I don't know what I am doing and the fault is mine 😃  
