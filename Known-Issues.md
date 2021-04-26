@@ -1,11 +1,9 @@
-1. If you have 2-factor authentication enabled for your Fanball/WIS account, this app will not work out of the box. You know if 2-factor auth is enabled when you receive a text message with a code after logging in from a new browser. There a workaround that will allow you to enter the code you receive. In the folder where you are running the application from, there should be a file called 'config.ini'. Open that file with a text editor. At the bottom of the file add the following text and save the file:
+1. If you have 2-factor authentication enabled for your Fanball/WIS account, you should try to use the Beta v0.4.1. It changes the way authentication works in the app and should be compatible. When you "Login to Store Cookie", you will follow the normal authentication process and eventually entering the security code that is texted to you. Afterwards your cookie will be stored for reuse later.
 
-    ```
-    [Browser]
-    headless = false
-    timer_expect_navigation = 60000
-    ```
-    
-    When you run the app this time and Initialize Recruits, this time you will see a Firefox web browser open and log you in. Then you should see a prompt to enter the 2-factor security code that was texted to you. Submit the code and the browser should continue on with the automated process of grabbing the recruits.
-
-2. If the application won't run at all, it is possible your anti-virus and/or firewall are blocking the program from running. Please make sure you allow/unblock the app.
+2. If the application won't run at all there a few potential ideas:
+   * It is possible your anti-virus and/or firewall are blocking the program from running. If you are comfortable doing so, you can allow/unblock the app.
+   * It is possible that your Windows OS is missing certain binaries. One potential solution is to install the latest Microsoft VC++ 2019 Redistributable.
+   * You can download a debug version of the app [here](https://gdrecruit.s3.amazonaws.com/beta/gdrecruit_beta_debug.exe) and follow these instructions:
+      1. Open a Powershell prompt and go to the directory where you saved the gdrecruit_beta_debug.exe
+      2. Run the following command: `.\gdrecruit_beta_debug.exe *>&1 | tee -Append debug.txt`
+      3. Email the created debug.txt file to gdrecruit@mailthink.net
