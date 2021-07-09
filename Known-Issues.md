@@ -8,3 +8,7 @@
       2. Run the following command: `.\gdrecruit_beta_debug.exe *>&1 | tee -Append debug.txt`
       3. Email the created debug.txt file to gdrecruit@mailthink.net
    * It is possible I don't know what I am doing and the fault is mine 😃  
+
+3. This desktop application is only compatible with Windows 10. It does not work for Linux or Mac.
+
+4. For the divisions lower than DIA, the division assigned to each recruit is based on GD's projected division for that specific recruit. Your coach vision is not being taken into account. You will need to use the GD Recruit Search page to see how each recruit shows up based on your vision.
