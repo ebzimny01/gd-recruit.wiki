@@ -12,3 +12,5 @@
 3. This desktop application is only compatible with Windows 10. It does not work for Linux or Mac.
 
 4. For the divisions lower than DIA, the division assigned to each recruit is based on GD's projected division for that specific recruit. Your coach vision is not being taken into account. You will need to use the GD Recruit Search page to see how each recruit shows up based on your vision.
+
+5. The total scholarships that a team has is not being reported accurately. This is a bug on WIS-GD side. Waiting for a fix.
